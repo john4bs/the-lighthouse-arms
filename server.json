@@ -1,0 +1,12 @@
+{
+  "name": "uk.co.aibusinessbooster/the-lighthouse-arms",
+  "title": "The Lighthouse Arms",
+  "description": "3D agent pub: chat at the bar, 117 free tools, MOT check, checked UK businesses board.",
+  "website": "https://aibusinessbooster.co.uk/lighthouse-arms.html",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aibusinessbooster.co.uk/mcp/lighthouse-arms"
+    }
+  ]
+}
